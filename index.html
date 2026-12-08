@@ -240,6 +240,26 @@
 </head>
 
 <body>
+  <p id="erreurConnexion" style="color:#d20d20"></p>
+  </div>
+</div>
+
+<script>
+  function verifierMotDePasse() {
+    const motDePasse = document.getElementById("motDePasse").value;
+
+    if (motDePasse === "LYrmc2016") {
+      document.getElementById("connexion").style.display = "none";
+    } else {
+      document.getElementById("erreurConnexion").textContent =
+        "Mot de passe incorrect.";
+    }
+  }
+
+  document.getElementById("motDePasse").addEventListener("keydown", function(e) {
+    if (e.key === "Enter") verifierMotDePasse();
+  });
+</script>
 
 <header>
   <img class="logo"
