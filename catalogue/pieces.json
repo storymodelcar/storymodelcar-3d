@@ -1,3 +1,13 @@
 {
-  "pieces":[]
+  "pieces":[
+  {
+  "id": "SMC-0001",
+  "marque": "Renault",
+  "modele": "CLio Williams",
+  "nom": "Pare-chocs avant"
+  "image": "",
+  "fichier3d": ""
+}
+]
+
 }
